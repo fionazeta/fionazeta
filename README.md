@@ -1,16 +1,20 @@
-## Hi there 👋
+### Well hello there! .✦ ݁˖
 
-<!--
-**fionazeta/fionazeta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Fiona, I'm a computer science student based in Argentina 🇦🇷
 
-Here are some ideas to get you started:
+I have experience in web app development, collaborative projects and undergraduate teaching. \
+My main goal is to gain experience while I learn about different areas in comp-sci, such as cybersecurity, quantum computing and open source collaboration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tools & Tech ✎
++ React, CSS, HTML
++ Python (Flask), Java, Bash, Pascal, PHP, SQL, Git
++ Figma, GIMP
++ Linux
+
+---
+### About me! ۶۟ৎ
++ Coffee drinker
++ I like books and knitting
++ Open Source fan
